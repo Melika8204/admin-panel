@@ -16,7 +16,7 @@ export const BarChartComponent = () => {
         <BarChart data={dataToRender}>
           <XAxis dataKey="name" stroke="#94a3b8" />
           <YAxis stroke="#94a3b8" />
-          <Tooltip />
+          <Tooltip   />
           <Bar dataKey="value" fill="#06b6d4" radius={[4,4,0,0]} />
         </BarChart>
       </ResponsiveContainer>

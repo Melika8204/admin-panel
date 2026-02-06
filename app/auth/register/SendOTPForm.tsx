@@ -34,7 +34,7 @@ export const SendOTPForm: React.FC<Props> = ({ emailOrPhone, onVerified, onBack 
 
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
-      <p className="text-slate-400 text-sm">{info}</p>
+      {/* <p className="text-slate-400 text-sm">{info}</p> */}
 
       <input
         type="text"
